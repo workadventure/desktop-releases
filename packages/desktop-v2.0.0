@@ -1,0 +1,40 @@
+Package: workadventure
+Version: 2.0.0
+Architecture: arm64
+Maintainer: WorkAdventure <hello@workadventu.re>
+Installed-Size: 289985
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: releases/download/desktop-v2.0.0/WorkAdventure-arm64.deb
+Size: 97575036
+MD5sum: d0a3a7672d0edb3ce4b451068ca2b307
+SHA1: e660a91049f45df69abaeaf179830b3de7383f8a
+SHA256: 25db1e64449505a75658537795e91e9e648db254b8fd6b30dd009c320204ecbb
+Section: default
+Priority: optional
+Homepage: https://workadventu.re
+Description:
+  Desktop application for WorkAdventure
+License: SEE LICENSE IN LICENSE.txt
+Vendor: WorkAdventure <hello@workadventu.re>
+
+Package: workadventure
+Version: 2.0.0
+Architecture: amd64
+Maintainer: WorkAdventure <hello@workadventu.re>
+Installed-Size: 285077
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: releases/download/desktop-v2.0.0/WorkAdventure-amd64.deb
+Size: 102696836
+MD5sum: 80dc42c6e6a9aaff1eb0576c3fd408d6
+SHA1: 37e94a2e37149d6602f197432c42eeec583e7740
+SHA256: bc08dce331d6acbf4a1e630a4a3b4dff51a4323477570168ba8678f5c064893a
+Section: default
+Priority: optional
+Homepage: https://workadventu.re
+Description:
+  Desktop application for WorkAdventure
+License: SEE LICENSE IN LICENSE.txt
+Vendor: WorkAdventure <hello@workadventu.re>
+
